@@ -1,1 +1,6 @@
 Welcome to the ChatUDP wiki!
+## INTRODUZIONE PER LA COMUNICAZIONE
+Welcome to the ChatUDP wiki. Con questo progetto andremo a vedere il funzionamento di una **_Connessione Client-Server per una comunicazione UDP._**
+
+Questa comunicazione logica viene eseguita attraverso i **_Socket_** : un oggetto software che permette l'invio e la ricezione di dati, tra host remoti o tra processi locali ed è costituito dalla coppia indirizzo IP e porta così permettendo di distinguere in maniera univoca le singole richieste all'interno della rete.
+**_User Datagram Protocol_**, anche detto UDP è un protocollo non sicuro che consente l’invio senza connessione di datagrammi nelle reti basate su indirizzi IP. Può inviare delle informazioni molto velocemente, in quanto non serve creare una connessione con il destinatario né attendere una risposta. Però, non viene garantita la corrette spedizione dei pacchetti per quanto riguarda l'integrità e la corretta sequenza. Altra pecca è che questo protocollo è esposto a manipolazioni o accessi di terzi.
